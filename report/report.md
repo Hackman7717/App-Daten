@@ -1,91 +1,91 @@
-# Deutsche Produkte, Stand 2026-11-23
+# Deutsche Produkte, Stand 2026-11-30
 
-- Produkte in der Datei: **247118** (7.4 MB gepackt, 19.6 MB entpackt)
-- Quelle: JSONL-Export (openfoodfacts-products.jsonl.gz), Laufzeit 519 s
-- Gelesen: 444433, davon Deutschland: 441066
-- Aussortiert: ohne Kalorien 179631, ohne Name 13280, ohne Barcode 837, unplausibel 200
-- Namen: deutsch 364160, andere Sprache 63452
+- Produkte in der Datei: **247800** (7.4 MB gepackt, 19.7 MB entpackt)
+- Quelle: JSONL-Export (openfoodfacts-products.jsonl.gz), Laufzeit 400 s
+- Gelesen: 445481, davon Deutschland: 442116
+- Aussortiert: ohne Kalorien 179985, ohne Name 13290, ohne Barcode 840, unplausibel 201
+- Namen: deutsch 365071, andere Sprache 63581
 
-## Handelsmarken (eigene Zuordnung, 53174 Produkte)
+## Handelsmarken (eigene Zuordnung, 53296 Produkte)
 
-- **Lidl**: 11215 Produkte. Lidl 3021, Milbona 1382, Chef Select 795, Dulano 639, Deluxe 541, Kania 458, Freshona 442, Vemondo 435, Metzgerfrisch 385, Solevita 288, Italiamo 227, Favorina 208
-- **Aldi**: 9177 Produkte. ALDI 4684, Milsani 573, Asia Green Garden 366, Trader Joe's 347, Choceur 242, Meine Metzgerei 238, Belbake 223, Rio d'Oro 202, Almare 198, GutBio 170, Lyttos 164, Goldähren 162
-- **Rewe/Penny**: 12225 Produkte. REWE 2986, ja! 2470, PENNY 2351, REWE Beste Wahl 1676, REWE Bio 1142, Wilhelm Brandenburg 336, Naturgut 275, REWE Feine Welt 231, Food For Future 209, Rewe To Go 163, Penny Ready 148, San Fabio 108
-- **Edeka/Netto**: 8337 Produkte. EDEKA 3792, Gut & Günstig 1602, Biobio 738, Gutes Land 554, Netto 489, EDEKA Bio 442, Gut Bio 410, EDEKA Herzstücke 101, Gut & Günstig 88, Mein Veggie Tag 80, Kunella 14, Marktkauf 10
-- **Kaufland**: 5506 Produkte. K-Classic 3322, Kaufland 1589, K-Bio 334, K-Favourites 164, K Take It Veggie 43, K-to-go 24, Exquisit 17, K Free 13
-- **dm**: 3621 Produkte. dmBio 3123, dm 316, Mivolis 166, Das Gesunde Plus 16
-- **Rossmann**: 1172 Produkte. Rossmann 502, enerBiO 480, Babydream 166, Altapharma 24
-- **Norma**: 823 Produkte. Gourmet Finest Cuisine 468, NORMA 338, Tradition 17
-- **Globus**: 543 Produkte. Globus 543
+- **Lidl**: 11250 Produkte. Lidl 3027, Milbona 1385, Chef Select 796, Dulano 641, Deluxe 545, Kania 458, Freshona 442, Vemondo 438, Metzgerfrisch 387, Solevita 289, Italiamo 227, Favorina 208
+- **Aldi**: 9202 Produkte. ALDI 4693, Milsani 575, Asia Green Garden 369, Trader Joe's 347, Choceur 242, Meine Metzgerei 238, Belbake 224, Rio d'Oro 202, Almare 198, GutBio 170, Lyttos 165, Goldähren 164
+- **Rewe/Penny**: 12253 Produkte. REWE 2978, ja! 2480, PENNY 2352, REWE Beste Wahl 1684, REWE Bio 1151, Wilhelm Brandenburg 339, Naturgut 276, REWE Feine Welt 233, Food For Future 209, Rewe To Go 163, Penny Ready 150, San Fabio 107
+- **Edeka/Netto**: 8352 Produkte. EDEKA 3797, Gut & Günstig 1605, Biobio 739, Gutes Land 556, Netto 490, EDEKA Bio 443, Gut Bio 409, EDEKA Herzstücke 102, Gut & Günstig 88, Mein Veggie Tag 80, Kunella 14, Edeka Genussmomente 10
+- **Kaufland**: 5519 Produkte. K-Classic 3332, Kaufland 1591, K-Bio 334, K-Favourites 164, K Take It Veggie 43, K-to-go 25, Exquisit 17, K Free 13
+- **dm**: 3624 Produkte. dmBio 3124, dm 318, Mivolis 166, Das Gesunde Plus 16
+- **Rossmann**: 1172 Produkte. Rossmann 501, enerBiO 481, Babydream 166, Altapharma 24
+- **Norma**: 827 Produkte. Gourmet Finest Cuisine 472, NORMA 338, Tradition 17
+- **Globus**: 542 Produkte. Globus 542
 - **tegut**: 539 Produkte. tegut 525, Tegut Bio 14
-- **Metro**: 553 Produkte. ARO 405, Metro Chef 146, Metro Premium 2
+- **Metro**: 552 Produkte. ARO 405, Metro Chef 145, Metro Premium 2
 
 ## Häufigste Marken
 
-1. ALDI: 4684
-2. Lidl: 4224
-3. REWE: 4020
-4. EDEKA: 3801
-5. K-Classic: 3335
-6. dmBio: 3123
-7. PENNY: 2610
-8. ja!: 2606
-9. Kaufland: 2303
-10. Gut & Günstig: 2205
-11. REWE Beste Wahl: 1919
-12. Alnatura: 1812
-13. Milbona: 1439
-14. Migros: 1331
-15. Coop: 1260
-16. REWE Bio: 1256
-17. Knorr: 1097
-18. Dr. Oetker: 990
-19. Lindt: 972
-20. Nestlé: 880
-21. Spar: 843
-22. Dennree: 815
-23. Chef Select: 797
-24. Alnatura gmbh: 788
+1. ALDI: 4693
+2. Lidl: 4234
+3. REWE: 4022
+4. EDEKA: 3805
+5. K-Classic: 3345
+6. dmBio: 3124
+7. ja!: 2615
+8. PENNY: 2609
+9. Kaufland: 2306
+10. Gut & Günstig: 2208
+11. REWE Beste Wahl: 1927
+12. Alnatura: 1814
+13. Milbona: 1442
+14. Migros: 1335
+15. Coop: 1267
+16. REWE Bio: 1263
+17. Knorr: 1099
+18. Dr. Oetker: 995
+19. Lindt: 976
+20. Nestlé: 883
+21. Spar: 842
+22. Dennree: 819
+23. Chef Select: 798
+24. Alnatura gmbh: 789
 25. Maggi: 781
-26. Jeden Tag: 764
-27. Biobio: 739
-28. Milsani: 700
-29. dm: 685
+26. Jeden Tag: 767
+27. Biobio: 740
+28. Milsani: 702
+29. dm: 687
 30. Koro: 684
-31. Haribo: 667
-32. Ja!: 647
-33. Dulano: 643
-34. EDEKA Bio: 581
-35. Esn: 580
+31. Haribo: 668
+32. Ja!: 646
+33. Dulano: 645
+34. Esn: 585
+35. EDEKA Bio: 583
 36. Rossmann: 575
-37. Gutes Land: 554
-38. Globus: 543
-39. Netto: 542
-40. Deluxe: 541
-41. enerBiO: 541
-42. Rapunzel: 528
+37. Gutes Land: 556
+38. Deluxe: 545
+39. Netto: 543
+40. Globus: 542
+41. enerBiO: 540
+42. Rapunzel: 529
 43. tegut: 527
-44. Bio: 504
-45. Gut & günstig: 494
-46. Gourmet Finest Cuisine: 468
+44. Bio: 506
+45. Gut & günstig: 493
+46. Gourmet Finest Cuisine: 472
 47. Kania: 461
-48. Vemondo: 454
-49. Asia Green Garden: 450
-50. Freshona: 444
-51. Iglo: 444
-52. Milka: 434
-53. Müller: 414
-54. Metzgerfrisch: 413
-55. Gut Bio: 411
+48. Vemondo: 457
+49. Asia Green Garden: 453
+50. Iglo: 448
+51. Freshona: 444
+52. Milka: 436
+53. Müller: 417
+54. Metzgerfrisch: 415
+55. Gut Bio: 410
 56. ARO: 408
 57. Netto md: 403
-58. Ehrmann: 400
-59. Rewe bio: 396
-60. Rewe beste wahl: 396
+58. Ehrmann: 401
+59. Rewe bio: 393
+60. Rewe beste wahl: 393
 
 ## Die 50 ersten Produkte der Datei
 
-1. Frischkäsezubereitung Original (Doppelrahmstufe) · Philadelphia
+1. Philadelphia Original · Philadelphia
 2. Brotaufstrich · Nutella Creme
 3. Oatly! Barista Edition Hafer · Oatly
 4. Nutella Nuss-Nugat-Creme · Ferrero
@@ -111,7 +111,7 @@
 24. Chipsfrisch ungarisch · funny-frisch
 25. chipsfrisch ungarisch · funny-frisch
 26. Kærgården - ungesalzen · Arla
-27. Ketchup · Heinz
+27. Heinz Ketchup · Heinz
 28. Knäckebrot mit Roggensauerteig · Lantmännen Cerealia Oy
 29. Danone ALPRO® Joghurt Soja Natur ungesüßt · alpro
 30. Sour Cream & Onion · Pringles
