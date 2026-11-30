@@ -1,0 +1,1005 @@
+{
+ "stand": "2026-11-30",
+ "quelle": "JSONL-Export (openfoodfacts-products.jsonl.gz)",
+ "datei": "de-20261130-0b083dd7.tsv.gz",
+ "mb": 7.4,
+ "mb_entpackt": 19.7,
+ "zaehler": {
+  "gelesen": 445481,
+  "deutschland": 442116,
+  "name_de": 365071,
+  "werte_as_sold": 249090,
+  "behalten": 247800,
+  "name_andere": 63581,
+  "ohne_kalorien": 179985,
+  "ohne_name": 13290,
+  "kalorien_unplausibel": 151,
+  "werte_wie_verkauft": 899,
+  "handelsmarke": 53296,
+  "werte_prepared": 216,
+  "naehrwerte_unplausibel": 50,
+  "ohne_code": 840,
+  "werte_alt": 83,
+  "veraltet": 72
+ },
+ "sekunden": 400,
+ "top_marken": [
+  [
+   "ALDI",
+   4693
+  ],
+  [
+   "Lidl",
+   4234
+  ],
+  [
+   "REWE",
+   4022
+  ],
+  [
+   "EDEKA",
+   3805
+  ],
+  [
+   "K-Classic",
+   3345
+  ],
+  [
+   "dmBio",
+   3124
+  ],
+  [
+   "ja!",
+   2615
+  ],
+  [
+   "PENNY",
+   2609
+  ],
+  [
+   "Kaufland",
+   2306
+  ],
+  [
+   "Gut & Günstig",
+   2208
+  ],
+  [
+   "REWE Beste Wahl",
+   1927
+  ],
+  [
+   "Alnatura",
+   1814
+  ],
+  [
+   "Milbona",
+   1442
+  ],
+  [
+   "Migros",
+   1335
+  ],
+  [
+   "Coop",
+   1267
+  ],
+  [
+   "REWE Bio",
+   1263
+  ],
+  [
+   "Knorr",
+   1099
+  ],
+  [
+   "Dr. Oetker",
+   995
+  ],
+  [
+   "Lindt",
+   976
+  ],
+  [
+   "Nestlé",
+   883
+  ],
+  [
+   "Spar",
+   842
+  ],
+  [
+   "Dennree",
+   819
+  ],
+  [
+   "Chef Select",
+   798
+  ],
+  [
+   "Alnatura gmbh",
+   789
+  ],
+  [
+   "Maggi",
+   781
+  ],
+  [
+   "Jeden Tag",
+   767
+  ],
+  [
+   "Biobio",
+   740
+  ],
+  [
+   "Milsani",
+   702
+  ],
+  [
+   "dm",
+   687
+  ],
+  [
+   "Koro",
+   684
+  ],
+  [
+   "Haribo",
+   668
+  ],
+  [
+   "Ja!",
+   646
+  ],
+  [
+   "Dulano",
+   645
+  ],
+  [
+   "Esn",
+   585
+  ],
+  [
+   "EDEKA Bio",
+   583
+  ],
+  [
+   "Rossmann",
+   575
+  ],
+  [
+   "Gutes Land",
+   556
+  ],
+  [
+   "Deluxe",
+   545
+  ],
+  [
+   "Netto",
+   543
+  ],
+  [
+   "Globus",
+   542
+  ],
+  [
+   "enerBiO",
+   540
+  ],
+  [
+   "Rapunzel",
+   529
+  ],
+  [
+   "tegut",
+   527
+  ],
+  [
+   "Bio",
+   506
+  ],
+  [
+   "Gut & günstig",
+   493
+  ],
+  [
+   "Gourmet Finest Cuisine",
+   472
+  ],
+  [
+   "Kania",
+   461
+  ],
+  [
+   "Vemondo",
+   457
+  ],
+  [
+   "Asia Green Garden",
+   453
+  ],
+  [
+   "Iglo",
+   448
+  ],
+  [
+   "Freshona",
+   444
+  ],
+  [
+   "Milka",
+   436
+  ],
+  [
+   "Müller",
+   417
+  ],
+  [
+   "Metzgerfrisch",
+   415
+  ],
+  [
+   "Gut Bio",
+   410
+  ],
+  [
+   "ARO",
+   408
+  ],
+  [
+   "Netto md",
+   403
+  ],
+  [
+   "Ehrmann",
+   401
+  ],
+  [
+   "Rewe bio",
+   393
+  ],
+  [
+   "Rewe beste wahl",
+   393
+  ],
+  [
+   "Hipp",
+   385
+  ],
+  [
+   "Cucina",
+   370
+  ],
+  [
+   "Clever",
+   357
+  ],
+  [
+   "More",
+   357
+  ],
+  [
+   "Trader Joe's",
+   354
+  ],
+  [
+   "Wilhelm Brandenburg",
+   343
+  ],
+  [
+   "NORMA",
+   338
+  ],
+  [
+   "K-Bio",
+   337
+  ],
+  [
+   "Ruf",
+   332
+  ],
+  [
+   "Gut bio",
+   325
+  ],
+  [
+   "Ferrero",
+   324
+  ],
+  [
+   "Danone",
+   313
+  ],
+  [
+   "Choceur",
+   310
+  ],
+  [
+   "Solevita",
+   296
+  ],
+  [
+   "FRoSTA",
+   295
+  ],
+  [
+   "Naturaplan",
+   285
+  ],
+  [
+   "Billa",
+   279
+  ],
+  [
+   "Landliebe",
+   278
+  ],
+  [
+   "Naturgut",
+   277
+  ],
+  [
+   "Mymuesli",
+   277
+  ]
+ ],
+ "handel": {
+  "Lidl": {
+   "summe": 11250,
+   "marken": [
+    [
+     "Lidl",
+     3027
+    ],
+    [
+     "Milbona",
+     1385
+    ],
+    [
+     "Chef Select",
+     796
+    ],
+    [
+     "Dulano",
+     641
+    ],
+    [
+     "Deluxe",
+     545
+    ],
+    [
+     "Kania",
+     458
+    ],
+    [
+     "Freshona",
+     442
+    ],
+    [
+     "Vemondo",
+     438
+    ],
+    [
+     "Metzgerfrisch",
+     387
+    ],
+    [
+     "Solevita",
+     289
+    ],
+    [
+     "Italiamo",
+     227
+    ],
+    [
+     "Favorina",
+     208
+    ],
+    [
+     "Alesto",
+     206
+    ],
+    [
+     "Vitasia",
+     192
+    ],
+    [
+     "Crownfield",
+     185
+    ],
+    [
+     "Combino",
+     167
+    ],
+    [
+     "Sondey",
+     146
+    ],
+    [
+     "Grafschafter",
+     145
+    ],
+    [
+     "Eridanous",
+     134
+    ],
+    [
+     "Snack Day",
+     130
+    ],
+    [
+     "Gelatelli",
+     128
+    ],
+    [
+     "Mcennedy",
+     117
+    ],
+    [
+     "Sol Mar",
+     105
+    ],
+    [
+     "Freeway",
+     100
+    ],
+    [
+     "Golden Sun",
+     88
+    ],
+    [
+     "Nixe",
+     82
+    ],
+    [
+     "Baresa",
+     77
+    ],
+    [
+     "Pilos",
+     76
+    ],
+    [
+     "Ocean Sea",
+     54
+    ],
+    [
+     "Bellarom",
+     46
+    ],
+    [
+     "Pikok",
+     46
+    ],
+    [
+     "Saskia",
+     39
+    ],
+    [
+     "Fin Carré",
+     31
+    ],
+    [
+     "Envia",
+     26
+    ],
+    [
+     "Harvest Basket",
+     22
+    ],
+    [
+     "Perlenbacher",
+     17
+    ],
+    [
+     "Bio Organic",
+     17
+    ],
+    [
+     "Trattoria Alfredo",
+     8
+    ],
+    [
+     "Chef Select You",
+     8
+    ],
+    [
+     "Vitafit",
+     7
+    ],
+    [
+     "Cowbelle",
+     4
+    ],
+    [
+     "W5",
+     3
+    ],
+    [
+     "Linessa",
+     1
+    ]
+   ]
+  },
+  "Aldi": {
+   "summe": 9202,
+   "marken": [
+    [
+     "ALDI",
+     4693
+    ],
+    [
+     "Milsani",
+     575
+    ],
+    [
+     "Asia Green Garden",
+     369
+    ],
+    [
+     "Trader Joe's",
+     347
+    ],
+    [
+     "Choceur",
+     242
+    ],
+    [
+     "Meine Metzgerei",
+     238
+    ],
+    [
+     "Belbake",
+     224
+    ],
+    [
+     "Rio d'Oro",
+     202
+    ],
+    [
+     "Almare",
+     198
+    ],
+    [
+     "GutBio",
+     170
+    ],
+    [
+     "Lyttos",
+     165
+    ],
+    [
+     "Goldähren",
+     164
+    ],
+    [
+     "Gut Drei Eichen",
+     138
+    ],
+    [
+     "Mucci",
+     136
+    ],
+    [
+     "Gourmet",
+     128
+    ],
+    [
+     "Farmer",
+     121
+    ],
+    [
+     "Nur Nur Natur",
+     119
+    ],
+    [
+     "Sweet Valley",
+     112
+    ],
+    [
+     "Cucina Nobile",
+     106
+    ],
+    [
+     "Sun Snacks",
+     88
+    ],
+    [
+     "Wonnemeyer",
+     84
+    ],
+    [
+     "Moser Roth",
+     79
+    ],
+    [
+     "Golden Bridge",
+     75
+    ],
+    [
+     "Knusperone",
+     73
+    ],
+    [
+     "Westminster",
+     67
+    ],
+    [
+     "Happy Harvest",
+     55
+    ],
+    [
+     "La Finesse",
+     54
+    ],
+    [
+     "River",
+     53
+    ],
+    [
+     "Bon Gelati",
+     35
+    ],
+    [
+     "Park Street Deli",
+     20
+    ],
+    [
+     "ALDI SÜD",
+     14
+    ],
+    [
+     "Tukan",
+     11
+    ],
+    [
+     "Mama Mancini",
+     10
+    ],
+    [
+     "Deli Reform",
+     9
+    ],
+    [
+     "Casa Morando",
+     8
+    ],
+    [
+     "Just Veg",
+     8
+    ],
+    [
+     "Snackfun",
+     5
+    ],
+    [
+     "ALDI Nord",
+     4
+    ],
+    [
+     "Kokett",
+     2
+    ],
+    [
+     "Lacura",
+     1
+    ]
+   ]
+  },
+  "Rewe/Penny": {
+   "summe": 12253,
+   "marken": [
+    [
+     "REWE",
+     2978
+    ],
+    [
+     "ja!",
+     2480
+    ],
+    [
+     "PENNY",
+     2352
+    ],
+    [
+     "REWE Beste Wahl",
+     1684
+    ],
+    [
+     "REWE Bio",
+     1151
+    ],
+    [
+     "Wilhelm Brandenburg",
+     339
+    ],
+    [
+     "Naturgut",
+     276
+    ],
+    [
+     "REWE Feine Welt",
+     233
+    ],
+    [
+     "Food For Future",
+     209
+    ],
+    [
+     "Rewe To Go",
+     163
+    ],
+    [
+     "Penny Ready",
+     150
+    ],
+    [
+     "San Fabio",
+     107
+    ],
+    [
+     "Rewe Regional",
+     81
+    ],
+    [
+     "REWE frei von",
+     50
+    ]
+   ]
+  },
+  "Edeka/Netto": {
+   "summe": 8352,
+   "marken": [
+    [
+     "EDEKA",
+     3797
+    ],
+    [
+     "Gut & Günstig",
+     1605
+    ],
+    [
+     "Biobio",
+     739
+    ],
+    [
+     "Gutes Land",
+     556
+    ],
+    [
+     "Netto",
+     490
+    ],
+    [
+     "EDEKA Bio",
+     443
+    ],
+    [
+     "Gut Bio",
+     409
+    ],
+    [
+     "EDEKA Herzstücke",
+     102
+    ],
+    [
+     "Gut & Günstig",
+     88
+    ],
+    [
+     "Mein Veggie Tag",
+     80
+    ],
+    [
+     "Kunella",
+     14
+    ],
+    [
+     "Edeka Genussmomente",
+     10
+    ],
+    [
+     "Marktkauf",
+     10
+    ],
+    [
+     "Bio Bio",
+     8
+    ],
+    [
+     "Edeka Zuhause",
+     1
+    ]
+   ]
+  },
+  "Kaufland": {
+   "summe": 5519,
+   "marken": [
+    [
+     "K-Classic",
+     3332
+    ],
+    [
+     "Kaufland",
+     1591
+    ],
+    [
+     "K-Bio",
+     334
+    ],
+    [
+     "K-Favourites",
+     164
+    ],
+    [
+     "K Take It Veggie",
+     43
+    ],
+    [
+     "K-to-go",
+     25
+    ],
+    [
+     "Exquisit",
+     17
+    ],
+    [
+     "K Free",
+     13
+    ]
+   ]
+  },
+  "dm": {
+   "summe": 3624,
+   "marken": [
+    [
+     "dmBio",
+     3124
+    ],
+    [
+     "dm",
+     318
+    ],
+    [
+     "Mivolis",
+     166
+    ],
+    [
+     "Das Gesunde Plus",
+     16
+    ]
+   ]
+  },
+  "Rossmann": {
+   "summe": 1172,
+   "marken": [
+    [
+     "Rossmann",
+     501
+    ],
+    [
+     "enerBiO",
+     481
+    ],
+    [
+     "Babydream",
+     166
+    ],
+    [
+     "Altapharma",
+     24
+    ]
+   ]
+  },
+  "Norma": {
+   "summe": 827,
+   "marken": [
+    [
+     "Gourmet Finest Cuisine",
+     472
+    ],
+    [
+     "NORMA",
+     338
+    ],
+    [
+     "Tradition",
+     17
+    ]
+   ]
+  },
+  "Globus": {
+   "summe": 542,
+   "marken": [
+    [
+     "Globus",
+     542
+    ]
+   ]
+  },
+  "tegut": {
+   "summe": 539,
+   "marken": [
+    [
+     "tegut",
+     525
+    ],
+    [
+     "Tegut Bio",
+     14
+    ]
+   ]
+  },
+  "Metro": {
+   "summe": 552,
+   "marken": [
+    [
+     "ARO",
+     405
+    ],
+    [
+     "Metro Chef",
+     145
+    ],
+    [
+     "Metro Premium",
+     2
+    ]
+   ]
+  }
+ },
+ "erste_50": [
+  "Philadelphia Original · Philadelphia",
+  "Brotaufstrich · Nutella Creme",
+  "Oatly! Barista Edition Hafer · Oatly",
+  "Nutella Nuss-Nugat-Creme · Ferrero",
+  "Kalinka Kefir Fettarm Mild Pur · Müller",
+  "Nutella · Ferrero",
+  "Suppenwürze · Maggi",
+  "Nutella · Ferrero",
+  "Irische Butter · Kerrygold",
+  "Wasser Volvic naturelle, 6erPack · Volvic",
+  "Monster Energy Ultra · Monster Beverage Corporation",
+  "Kalinka Kefir · müller",
+  "Schoko Reis Waffeln · Alnatura",
+  "Coca-Cola Original · Coca-Cola Company",
+  "Veganer Schinken-Spicker Mortadella · Rügenwalder Mühle",
+  "Haferflocken Blütenzart · Kölln",
+  "Schinken Spicker - Grillgemüse · Rügenwalder Mühle",
+  "Red Bull Energydrink Classic · Red Bull",
+  "Kerrygold extra Butter & Rapsöl - ungesalzen · Kerrygold",
+  "Gemüse Brühwürfel · dmBio",
+  "Philadelphia Original · Mondelez",
+  "Toffifee 15er · Storck",
+  "Knäckebrot Vollkorn Roggen · wasa",
+  "Chipsfrisch ungarisch · funny-frisch",
+  "chipsfrisch ungarisch · funny-frisch",
+  "Kærgården - ungesalzen · Arla",
+  "Heinz Ketchup · Heinz",
+  "Knäckebrot mit Roggensauerteig · Lantmännen Cerealia Oy",
+  "Danone ALPRO® Joghurt Soja Natur ungesüßt · alpro",
+  "Sour Cream & Onion · Pringles",
+  "Pringles Original · Pringles",
+  "not milk · alpro",
+  "Nuss-Nougat-Creme · Rapunzel",
+  "Club-Mate Original · Club Mate",
+  "Paulaner Spezi 0.5 Liter · Paulaner",
+  "Milch Mandel ohne Zucker · Vemondo",
+  "Senf mittelscharf · Baut'zner",
+  "Coca-Cola Zero · Coca-Cola",
+  "Nutella Nuss-Nugat-Creme · Ferrero",
+  "Eiweißbrot · Goldähren",
+  "Magarine 30%fett · Becel",
+  "Lätta \\\\\\ 🔺 3x Kerrygold \\\\\\ 🔺 3x Rama \\\\\\ 1x Streichfein · Lätta",
+  "Leibniz Butterkeks · Bahlsen",
+  "Lätta original · Lätta",
+  "Hüttenkäse Original · Gervais",
+  "Kinder Riegel Einzelpackung · Kinder",
+  "Butter · Weihenstephan",
+  "Almette Natur · Almette",
+  "Erdnüsse geröstet & gesalzen · ültje",
+  "Meggle Feine Butter · Meggle"
+ ]
+}
