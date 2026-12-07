@@ -1,168 +1,168 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-07",
  "quelle": "JSONL-Export (openfoodfacts-products.jsonl.gz)",
- "datei": "de-20261130-0b083dd7.tsv.gz",
+ "datei": "de-20261207-736d37db.tsv.gz",
  "mb": 7.4,
- "mb_entpackt": 19.7,
+ "mb_entpackt": 19.8,
  "zaehler": {
-  "gelesen": 445481,
-  "deutschland": 442116,
-  "name_de": 365071,
-  "werte_as_sold": 249090,
-  "behalten": 247800,
-  "name_andere": 63581,
-  "ohne_kalorien": 179985,
-  "ohne_name": 13290,
-  "kalorien_unplausibel": 151,
-  "werte_wie_verkauft": 899,
-  "handelsmarke": 53296,
-  "werte_prepared": 216,
+  "gelesen": 446507,
+  "deutschland": 443145,
+  "name_de": 365920,
+  "werte_as_sold": 249692,
+  "behalten": 248405,
+  "name_andere": 63741,
+  "ohne_kalorien": 180389,
+  "ohne_name": 13310,
+  "kalorien_unplausibel": 150,
+  "werte_wie_verkauft": 900,
+  "handelsmarke": 53448,
+  "werte_prepared": 217,
   "naehrwerte_unplausibel": 50,
-  "ohne_code": 840,
+  "ohne_code": 841,
   "werte_alt": 83,
-  "veraltet": 72
+  "veraltet": 68
  },
- "sekunden": 400,
+ "sekunden": 327,
  "top_marken": [
   [
    "ALDI",
-   4693
+   4703
   ],
   [
    "Lidl",
-   4234
+   4248
   ],
   [
    "REWE",
-   4022
+   4024
   ],
   [
    "EDEKA",
-   3805
+   3816
   ],
   [
    "K-Classic",
-   3345
+   3362
   ],
   [
    "dmBio",
-   3124
+   3136
   ],
   [
    "ja!",
-   2615
+   2627
   ],
   [
    "PENNY",
-   2609
+   2610
   ],
   [
    "Kaufland",
-   2306
+   2314
   ],
   [
    "Gut & Günstig",
-   2208
+   2212
   ],
   [
    "REWE Beste Wahl",
-   1927
+   1939
   ],
   [
    "Alnatura",
-   1814
+   1815
   ],
   [
    "Milbona",
-   1442
+   1445
   ],
   [
    "Migros",
-   1335
-  ],
-  [
-   "Coop",
-   1267
+   1343
   ],
   [
    "REWE Bio",
-   1263
+   1278
+  ],
+  [
+   "Coop",
+   1271
   ],
   [
    "Knorr",
-   1099
+   1102
   ],
   [
    "Dr. Oetker",
-   995
+   998
   ],
   [
    "Lindt",
-   976
+   982
   ],
   [
    "Nestlé",
-   883
+   884
   ],
   [
    "Spar",
-   842
+   843
   ],
   [
    "Dennree",
-   819
+   822
   ],
   [
    "Chef Select",
-   798
+   803
   ],
   [
    "Alnatura gmbh",
-   789
+   790
   ],
   [
    "Maggi",
-   781
+   783
   ],
   [
    "Jeden Tag",
-   767
+   768
   ],
   [
    "Biobio",
-   740
+   742
   ],
   [
    "Milsani",
-   702
-  ],
-  [
-   "dm",
-   687
+   703
   ],
   [
    "Koro",
-   684
+   689
+  ],
+  [
+   "dm",
+   688
   ],
   [
    "Haribo",
-   668
-  ],
-  [
-   "Ja!",
-   646
+   669
   ],
   [
    "Dulano",
-   645
+   648
   ],
   [
-   "Esn",
-   585
+   "Ja!",
+   640
   ],
   [
    "EDEKA Bio",
-   583
+   591
+  ],
+  [
+   "Esn",
+   589
   ],
   [
    "Rossmann",
@@ -170,23 +170,23 @@
   ],
   [
    "Gutes Land",
-   556
+   558
   ],
   [
    "Deluxe",
-   545
-  ],
-  [
-   "Netto",
-   543
+   551
   ],
   [
    "Globus",
+   544
+  ],
+  [
+   "Netto",
    542
   ],
   [
    "enerBiO",
-   540
+   541
   ],
   [
    "Rapunzel",
@@ -206,43 +206,43 @@
   ],
   [
    "Gourmet Finest Cuisine",
-   472
+   477
   ],
   [
    "Kania",
-   461
+   460
   ],
   [
    "Vemondo",
-   457
+   459
   ],
   [
    "Asia Green Garden",
-   453
+   455
   ],
   [
    "Iglo",
-   448
+   446
   ],
   [
    "Freshona",
-   444
+   445
   ],
   [
    "Milka",
-   436
+   439
   ],
   [
    "Müller",
-   417
+   419
   ],
   [
    "Metzgerfrisch",
-   415
+   419
   ],
   [
    "Gut Bio",
-   410
+   412
   ],
   [
    "ARO",
@@ -250,19 +250,19 @@
   ],
   [
    "Netto md",
-   403
+   407
   ],
   [
    "Ehrmann",
    401
   ],
   [
-   "Rewe bio",
-   393
+   "Rewe beste wahl",
+   388
   ],
   [
-   "Rewe beste wahl",
-   393
+   "Rewe bio",
+   386
   ],
   [
    "Hipp",
@@ -270,15 +270,15 @@
   ],
   [
    "Cucina",
-   370
+   373
   ],
   [
    "Clever",
-   357
+   360
   ],
   [
    "More",
-   357
+   358
   ],
   [
    "Trader Joe's",
@@ -286,27 +286,27 @@
   ],
   [
    "Wilhelm Brandenburg",
-   343
+   344
   ],
   [
    "NORMA",
    338
   ],
   [
-   "K-Bio",
-   337
-  ],
-  [
    "Ruf",
-   332
+   333
   ],
   [
-   "Gut bio",
-   325
+   "K-Bio",
+   329
   ],
   [
    "Ferrero",
-   324
+   328
+  ],
+  [
+   "Gut bio",
+   323
   ],
   [
    "Danone",
@@ -314,15 +314,15 @@
   ],
   [
    "Choceur",
-   310
+   311
   ],
   [
    "Solevita",
-   296
+   297
   ],
   [
    "FRoSTA",
-   295
+   294
   ],
   [
    "Naturaplan",
@@ -330,7 +330,7 @@
   ],
   [
    "Billa",
-   279
+   281
   ],
   [
    "Landliebe",
@@ -347,43 +347,43 @@
  ],
  "handel": {
   "Lidl": {
-   "summe": 11250,
+   "summe": 11290,
    "marken": [
     [
      "Lidl",
-     3027
+     3032
     ],
     [
      "Milbona",
-     1385
+     1389
     ],
     [
      "Chef Select",
-     796
+     801
     ],
     [
      "Dulano",
-     641
+     644
     ],
     [
      "Deluxe",
-     545
+     551
     ],
     [
      "Kania",
-     458
+     457
     ],
     [
      "Freshona",
-     442
+     443
     ],
     [
      "Vemondo",
-     438
+     440
     ],
     [
      "Metzgerfrisch",
-     387
+     391
     ],
     [
      "Solevita",
@@ -395,7 +395,7 @@
     ],
     [
      "Favorina",
-     208
+     209
     ],
     [
      "Alesto",
@@ -403,39 +403,39 @@
     ],
     [
      "Vitasia",
-     192
+     193
     ],
     [
      "Crownfield",
-     185
+     186
     ],
     [
      "Combino",
      167
     ],
     [
+     "Grafschafter",
+     146
+    ],
+    [
      "Sondey",
      146
     ],
     [
-     "Grafschafter",
-     145
+     "Eridanous",
+     135
     ],
     [
-     "Eridanous",
-     134
+     "Gelatelli",
+     130
     ],
     [
      "Snack Day",
      130
     ],
     [
-     "Gelatelli",
-     128
-    ],
-    [
      "Mcennedy",
-     117
+     116
     ],
     [
      "Sol Mar",
@@ -447,7 +447,7 @@
     ],
     [
      "Golden Sun",
-     88
+     90
     ],
     [
      "Nixe",
@@ -455,7 +455,7 @@
     ],
     [
      "Baresa",
-     77
+     78
     ],
     [
      "Pilos",
@@ -463,11 +463,11 @@
     ],
     [
      "Ocean Sea",
-     54
+     55
     ],
     [
      "Bellarom",
-     46
+     47
     ],
     [
      "Pikok",
@@ -479,7 +479,7 @@
     ],
     [
      "Fin Carré",
-     31
+     32
     ],
     [
      "Envia",
@@ -499,14 +499,14 @@
     ],
     [
      "Trattoria Alfredo",
-     8
-    ],
-    [
-     "Chef Select You",
-     8
+     7
     ],
     [
      "Vitafit",
+     7
+    ],
+    [
+     "Chef Select You",
      7
     ],
     [
@@ -519,24 +519,24 @@
     ],
     [
      "Linessa",
-     1
+     2
     ]
    ]
   },
   "Aldi": {
-   "summe": 9202,
+   "summe": 9233,
    "marken": [
     [
      "ALDI",
-     4693
+     4703
     ],
     [
      "Milsani",
-     575
+     576
     ],
     [
      "Asia Green Garden",
-     369
+     371
     ],
     [
      "Trader Joe's",
@@ -544,19 +544,19 @@
     ],
     [
      "Choceur",
-     242
+     243
     ],
     [
      "Meine Metzgerei",
-     238
+     240
     ],
     [
      "Belbake",
-     224
+     225
     ],
     [
      "Rio d'Oro",
-     202
+     203
     ],
     [
      "Almare",
@@ -567,32 +567,32 @@
      170
     ],
     [
+     "Goldähren",
+     169
+    ],
+    [
      "Lyttos",
      165
     ],
     [
-     "Goldähren",
-     164
-    ],
-    [
      "Gut Drei Eichen",
-     138
+     141
     ],
     [
      "Mucci",
-     136
+     135
     ],
     [
      "Gourmet",
-     128
+     127
+    ],
+    [
+     "Nur Nur Natur",
+     122
     ],
     [
      "Farmer",
      121
-    ],
-    [
-     "Nur Nur Natur",
-     119
     ],
     [
      "Sweet Valley",
@@ -600,11 +600,11 @@
     ],
     [
      "Cucina Nobile",
-     106
+     110
     ],
     [
      "Sun Snacks",
-     88
+     89
     ],
     [
      "Wonnemeyer",
@@ -624,7 +624,7 @@
     ],
     [
      "Westminster",
-     67
+     68
     ],
     [
      "Happy Harvest",
@@ -644,7 +644,7 @@
     ],
     [
      "Park Street Deli",
-     20
+     18
     ],
     [
      "ALDI SÜD",
@@ -689,15 +689,15 @@
    ]
   },
   "Rewe/Penny": {
-   "summe": 12253,
+   "summe": 12290,
    "marken": [
     [
      "REWE",
-     2978
+     2977
     ],
     [
      "ja!",
-     2480
+     2493
     ],
     [
      "PENNY",
@@ -705,15 +705,15 @@
     ],
     [
      "REWE Beste Wahl",
-     1684
+     1694
     ],
     [
      "REWE Bio",
-     1151
+     1165
     ],
     [
      "Wilhelm Brandenburg",
-     339
+     340
     ],
     [
      "Naturgut",
@@ -721,15 +721,15 @@
     ],
     [
      "REWE Feine Welt",
-     233
+     235
     ],
     [
      "Food For Future",
-     209
+     211
     ],
     [
      "Rewe To Go",
-     163
+     164
     ],
     [
      "Penny Ready",
@@ -737,7 +737,7 @@
     ],
     [
      "San Fabio",
-     107
+     102
     ],
     [
      "Rewe Regional",
@@ -750,35 +750,35 @@
    ]
   },
   "Edeka/Netto": {
-   "summe": 8352,
+   "summe": 8374,
    "marken": [
     [
      "EDEKA",
-     3797
+     3808
     ],
     [
      "Gut & Günstig",
-     1605
+     1609
     ],
     [
      "Biobio",
-     739
+     741
     ],
     [
      "Gutes Land",
-     556
+     558
     ],
     [
      "Netto",
-     490
+     489
     ],
     [
      "EDEKA Bio",
-     443
+     449
     ],
     [
      "Gut Bio",
-     409
+     411
     ],
     [
      "EDEKA Herzstücke",
@@ -786,7 +786,7 @@
     ],
     [
      "Gut & Günstig",
-     88
+     85
     ],
     [
      "Mein Veggie Tag",
@@ -806,7 +806,7 @@
     ],
     [
      "Bio Bio",
-     8
+     7
     ],
     [
      "Edeka Zuhause",
@@ -815,23 +815,23 @@
    ]
   },
   "Kaufland": {
-   "summe": 5519,
+   "summe": 5530,
    "marken": [
     [
      "K-Classic",
-     3332
+     3349
     ],
     [
      "Kaufland",
-     1591
+     1594
     ],
     [
      "K-Bio",
-     334
+     326
     ],
     [
      "K-Favourites",
-     164
+     163
     ],
     [
      "K Take It Veggie",
@@ -852,19 +852,19 @@
    ]
   },
   "dm": {
-   "summe": 3624,
+   "summe": 3636,
    "marken": [
     [
      "dmBio",
-     3124
+     3131
     ],
     [
      "dm",
-     318
+     321
     ],
     [
      "Mivolis",
-     166
+     168
     ],
     [
      "Das Gesunde Plus",
@@ -873,7 +873,7 @@
    ]
   },
   "Rossmann": {
-   "summe": 1172,
+   "summe": 1173,
    "marken": [
     [
      "Rossmann",
@@ -881,7 +881,7 @@
     ],
     [
      "enerBiO",
-     481
+     482
     ],
     [
      "Babydream",
@@ -894,11 +894,11 @@
    ]
   },
   "Norma": {
-   "summe": 827,
+   "summe": 832,
    "marken": [
     [
      "Gourmet Finest Cuisine",
-     472
+     477
     ],
     [
      "NORMA",
@@ -911,16 +911,16 @@
    ]
   },
   "Globus": {
-   "summe": 542,
+   "summe": 544,
    "marken": [
     [
      "Globus",
-     542
+     544
     ]
    ]
   },
   "tegut": {
-   "summe": 539,
+   "summe": 537,
    "marken": [
     [
      "tegut",
@@ -928,12 +928,12 @@
     ],
     [
      "Tegut Bio",
-     14
+     12
     ]
    ]
   },
   "Metro": {
-   "summe": 552,
+   "summe": 549,
    "marken": [
     [
      "ARO",
@@ -941,23 +941,23 @@
     ],
     [
      "Metro Chef",
-     145
+     143
     ],
     [
      "Metro Premium",
-     2
+     1
     ]
    ]
   }
  },
  "erste_50": [
   "Philadelphia Original · Philadelphia",
-  "Brotaufstrich · Nutella Creme",
+  "Nutella · Ferrero",
   "Oatly! Barista Edition Hafer · Oatly",
   "Nutella Nuss-Nugat-Creme · Ferrero",
-  "Kalinka Kefir Fettarm Mild Pur · Müller",
+  "Kalinka Kefir fettarm mild · Müller",
   "Nutella · Ferrero",
-  "Suppenwürze · Maggi",
+  "Maggi Würze · Maggi",
   "Nutella · Ferrero",
   "Irische Butter · Kerrygold",
   "Wasser Volvic naturelle, 6erPack · Volvic",
@@ -966,18 +966,17 @@
   "Schoko Reis Waffeln · Alnatura",
   "Coca-Cola Original · Coca-Cola Company",
   "Veganer Schinken-Spicker Mortadella · Rügenwalder Mühle",
-  "Haferflocken Blütenzart · Kölln",
+  "Haferflocken · Kölln",
   "Schinken Spicker - Grillgemüse · Rügenwalder Mühle",
   "Red Bull Energydrink Classic · Red Bull",
   "Kerrygold extra Butter & Rapsöl - ungesalzen · Kerrygold",
   "Gemüse Brühwürfel · dmBio",
   "Philadelphia Original · Mondelez",
   "Toffifee 15er · Storck",
-  "Knäckebrot Vollkorn Roggen · wasa",
+  "Knäckebrot Vollkorn-Roggen · wasa",
   "Chipsfrisch ungarisch · funny-frisch",
   "chipsfrisch ungarisch · funny-frisch",
   "Kærgården - ungesalzen · Arla",
-  "Heinz Ketchup · Heinz",
   "Knäckebrot mit Roggensauerteig · Lantmännen Cerealia Oy",
   "Danone ALPRO® Joghurt Soja Natur ungesüßt · alpro",
   "Sour Cream & Onion · Pringles",
@@ -1000,6 +999,7 @@
   "Butter · Weihenstephan",
   "Almette Natur · Almette",
   "Erdnüsse geröstet & gesalzen · ültje",
-  "Meggle Feine Butter · Meggle"
+  "Feine Butter · Meggle",
+  "Ovomaltine Crunchy Cream · Ovomaltine"
  ]
 }

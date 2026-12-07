@@ -1,17 +1,17 @@
 {
- "version": "2026-11-30",
- "datei": "de-20261130-0b083dd7.tsv.gz",
+ "version": "2026-12-07",
+ "datei": "de-20261207-736d37db.tsv.gz",
  "pages": {
   "ok": true,
   "url": "https://hackman7717.github.io/App-Daten/",
-  "bytes": 7410564,
+  "bytes": 7429050,
   "cors": "*",
   "type": "application/gzip"
  },
  "raw": {
   "ok": true,
   "url": "https://raw.githubusercontent.com/Hackman7717/App-Daten/gh-pages/",
-  "bytes": 7410564,
+  "bytes": 7429050,
   "cors": "*",
   "type": "application/octet-stream"
  }
