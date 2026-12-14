@@ -1,0 +1,10 @@
+{
+ "format": "tb1",
+ "v": "2026-12-14",
+ "file": "de-20261214-bf06da63.tsv.gz",
+ "n": 249031,
+ "bytes": 7449725,
+ "raw": 19807001,
+ "sha256": "bf06da63c2c493a2fb077d1660cb00bbd806da02138b26369d5502c200170e40",
+ "quelle": "Open Food Facts (https://world.openfoodfacts.org), ODbL 1.0"
+}
