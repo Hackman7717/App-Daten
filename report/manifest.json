@@ -1,10 +1,10 @@
 {
  "format": "tb1",
- "v": "2026-12-14",
- "file": "de-20261214-bf06da63.tsv.gz",
- "n": 249031,
- "bytes": 7449725,
- "raw": 19807001,
- "sha256": "bf06da63c2c493a2fb077d1660cb00bbd806da02138b26369d5502c200170e40",
+ "v": "2026-12-21",
+ "file": "de-20261221-87ac6404.tsv.gz",
+ "n": 249695,
+ "bytes": 7474845,
+ "raw": 19869437,
+ "sha256": "87ac64049af5101d1c47eb149a61f72afc05316a79a03f068561dcc27ba04d8f",
  "quelle": "Open Food Facts (https://world.openfoodfacts.org), ODbL 1.0"
 }
